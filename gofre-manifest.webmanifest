@@ -1,0 +1,18 @@
+{
+  "name": "GOFRE — Gestion d'épargne",
+  "short_name": "GOFRE",
+  "description": "Gestion complète de l'épargne, des projets et du fonds de dépannage personnel.",
+  "lang": "fr-FR",
+  "dir": "ltr",
+  "start_url": "./GOFRE.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080d18",
+  "theme_color": "#214e5a",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {"src":"./gofre-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"./gofre-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
